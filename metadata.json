@@ -1,0 +1,6 @@
+{
+  "name": "Amtsdeutsch Decoder",
+  "description": "Plain-language explanations for Austrian official letters from Finanzamt, Magistrat, ÖGK, AMS, BFA, and landlords.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
